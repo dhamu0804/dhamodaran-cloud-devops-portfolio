@@ -28,6 +28,8 @@ body{font-size:16px}
 .education-entry>span,.cert-row>span{font-size:10px}
 .about-intro .text-link,.text-link{font-size:14px}
 .contact-email{font-size:15px}
+.contact-location{position:relative;z-index:1;color:#c0cbc3;font-size:14px;margin:24px 0 -20px}
+.profile-link{margin-left:16px}
 .contact-links a,.contact-links button{font-size:11px}
 .site-footer{font-size:11px}
 .infra-label,.deploy-top,.deploy-card>small,.hero-art-tag,.cloud-stamp b{font-size:9px}
@@ -57,4 +59,6 @@ body{font-size:16px}
   .about-copy{font-size:14px}
   .skill-group p,.education-entry p,.cert-row p{font-size:12.5px}
   .contact-email{font-size:12px}
+  .contact-location{font-size:12px}
+  .profile-link{margin-left:12px}
 }
